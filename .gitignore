@@ -16,7 +16,10 @@ frontend/dist/
 
 # Environment files
 .env
-.env.local
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
 
 # Editor/system files
 .vscode/
@@ -33,3 +36,4 @@ backend/data/chromadb_local/
 backend/rag_v3/data/
 backend/rag_v3/chromadb/
 backend/rag_v3/check_chroma.py
+
