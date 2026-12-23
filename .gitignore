@@ -16,7 +16,10 @@ frontend/dist/
 
 # Environment files
 .env
-.env.local
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
 
 # Editor/system files
 .vscode/
@@ -42,3 +45,4 @@ backend/vision_chromadb/
 
 # Training images
 backend/data/Agromind_Image/
+
